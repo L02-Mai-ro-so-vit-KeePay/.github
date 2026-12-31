@@ -2,7 +2,7 @@
 
 <a href="https://l02-mai-ro-so-vit-keepay.github.io/Keepay/"><img src="banner.jpg" width="100%" alt="Fourteen friends. One bill. Renoir's Luncheon of the Boating Party in a gold frame on a green wall"></a>
 
-<br><br>
+<br>
 
 **Someone always pays first. KeePay remembers who owes whom.**
 
@@ -31,16 +31,9 @@ KeePay is our project for Mobile Application Development (CO3043).
 
 <br>
 
-<sub>
-
-**On the walls,** all in the public domain
-<br>
-Pierre-Auguste Renoir, [*Luncheon of the Boating Party*](https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Luncheon_of_the_Boating_Party_-_Google_Art_Project.jpg), 1880–81 (banner and I)
-<br>
-Quentin Matsys, [*The Moneylender and His Wife*](https://commons.wikimedia.org/wiki/File:Le_pr%C3%AAteur_et_sa_femme_-_Quentin_Metsys_-_Mus%C3%A9e_du_Louvre_Peintures_INV_1444_%3B_MR_821.jpg), 1514 (II)
-<br>
-Johannes Vermeer, [*A Lady Writing*](https://commons.wikimedia.org/wiki/File:Johannes_Vermeer%2C_A_Lady_Writing%2C_c._1665%2C_NGA_46437.jpg), about 1665 (III)
-
-</sub>
+<sub>**On the walls,** all in the public domain</sub><br>
+<sub>Pierre-Auguste Renoir, [*Luncheon of the Boating Party*](https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Luncheon_of_the_Boating_Party_-_Google_Art_Project.jpg), 1880–81 (banner and I)</sub><br>
+<sub>Quentin Matsys, [*The Moneylender and His Wife*](https://commons.wikimedia.org/wiki/File:Le_pr%C3%AAteur_et_sa_femme_-_Quentin_Metsys_-_Mus%C3%A9e_du_Louvre_Peintures_INV_1444_%3B_MR_821.jpg), 1514 (II)</sub><br>
+<sub>Johannes Vermeer, [*A Lady Writing*](https://commons.wikimedia.org/wiki/File:Johannes_Vermeer%2C_A_Lady_Writing%2C_c._1665%2C_NGA_46437.jpg), about 1665 (III)</sub>
 
 </div>
