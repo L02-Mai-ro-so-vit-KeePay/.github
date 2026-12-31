@@ -25,9 +25,9 @@ Team **Mai-rô-sơ vít**, from Ho Chi Minh City University of Technology, VNU-H
 <br>
 KeePay is our project for Mobile Application Development (CO3043).
 
-| <a href="https://github.com/lamelihuynh"><img src="https://github.com/lamelihuynh.png?size=200" width="100" alt=""></a> | <a href="https://github.com/minhthu-16"><img src="https://github.com/minhthu-16.png?size=200" width="100" alt=""></a> | <a href="https://github.com/tainlp0306"><img src="https://github.com/tainlp0306.png?size=200" width="100" alt=""></a> |
-| :---: | :---: | :---: |
-| [lamelihuynh](https://github.com/lamelihuynh) | [minhthu-16](https://github.com/minhthu-16) | [tainlp0306](https://github.com/tainlp0306) |
+| <a href="https://github.com/lamelihuynh"><img src="https://github.com/lamelihuynh.png?size=200" width="100" alt=""></a> | <a href="https://github.com/minhthu-16"><img src="https://github.com/minhthu-16.png?size=200" width="100" alt=""></a> | <a href="https://github.com/tainlp0306"><img src="https://github.com/tainlp0306.png?size=200" width="100" alt=""></a> | <a href="https://github.com/tanbuikmt"><img src="https://github.com/tanbuikmt.png?size=200" width="100" alt=""></a> | <a href="https://github.com/THANHLOC1102"><img src="https://github.com/THANHLOC1102.png?size=200" width="100" alt=""></a> |
+| :---: | :---: | :---: | :---: | :---: |
+| [lamelihuynh](https://github.com/lamelihuynh) | [minhthu-16](https://github.com/minhthu-16) | [tainlp0306](https://github.com/tainlp0306) | [tanbuikmt](https://github.com/tanbuikmt) | [THANHLOC1102](https://github.com/THANHLOC1102) |
 
 <br>
 
